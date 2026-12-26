@@ -15,9 +15,9 @@
             }
         },
         {
-            "name": "bash",
+            "name": "bashall",
             "request": "launch",
-            "type": "dart"
+            "type": "dart",
         },
     ]
 }

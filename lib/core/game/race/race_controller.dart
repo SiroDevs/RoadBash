@@ -2,11 +2,11 @@
 import 'dart:math' as math;
 
 // Project imports:
+import '../../../common/art/look/rider_look.dart';
+import '../../../common/art/look/rider_looks.dart';
 import '../../../domain/models/level_rules.dart';
 import '../../../domain/models/scene_id.dart';
 import '../../../domain/models/traffic_offence.dart';
-import '../../../common/art/look/rider_look.dart';
-import '../../../common/art/look/rider_looks.dart';
 import '../road/config/road_config.dart';
 import '../road/config/vehicle_config.dart';
 import 'race_result.dart';

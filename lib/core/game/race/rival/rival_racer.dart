@@ -3,8 +3,8 @@ import 'dart:math' as math;
 import 'dart:ui';
 
 // Project imports:
-import '../../rider/crash_state.dart';
 import '../../../../common/art/rider_sprite.dart';
+import '../../rider/crash_state.dart';
 import '../../road/config/vehicle_config.dart';
 import '../../road/road_renderer.dart';
 import '../../road/traffic/road_actor.dart';
@@ -14,8 +14,8 @@ import 'rival_brain.dart';
 import 'rival_facing.dart';
 import 'rival_ground.dart';
 import 'rival_lane.dart';
-import 'rival_parking.dart';
 import 'rival_lookout.dart';
+import 'rival_parking.dart';
 import 'rival_pose_driver.dart';
 import 'rival_steering.dart';
 import 'start_grid.dart';

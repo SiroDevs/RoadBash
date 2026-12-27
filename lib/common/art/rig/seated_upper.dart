@@ -3,9 +3,9 @@ import 'dart:math' as math;
 import 'dart:ui';
 
 // Project imports:
+import '../rider_pose.dart';
 import '../sheet/art_ink.dart';
 import '../sheet/part_motion.dart';
-import '../rider_pose.dart';
 import 'yaw_curves.dart';
 
 /// Helmet, torso and arms of the seated rider, turning with yaw.

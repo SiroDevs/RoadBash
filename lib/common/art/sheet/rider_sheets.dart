@@ -2,8 +2,8 @@
 import 'art_shape.dart';
 import 'data/rider_front_data.dart';
 import 'data/rider_rear_data.dart';
-import 'data/rider_seated_data.dart';
 import 'data/rider_running_data.dart';
+import 'data/rider_seated_data.dart';
 import 'data/rider_sideways_data.dart';
 import 'data/rider_standing_data.dart';
 

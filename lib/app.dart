@@ -69,7 +69,7 @@ class AppViewState extends State<AppView> {
               routerConfig: _router,
               theme: AppTheme.lightTheme(),
               darkTheme: AppTheme.darkTheme(),
-              supportedLocales: const [Locale('en'), Locale('sw')],
+              supportedLocales: AppLocalizations.supportedLocales,
               debugShowCheckedModeBanner: false,
               builder: (context, child) => AudioWarmUp(
                 child: TextScaleFactor(child: child ?? const SizedBox.shrink()),

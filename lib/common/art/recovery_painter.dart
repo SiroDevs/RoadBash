@@ -2,11 +2,11 @@
 import 'dart:ui';
 
 // Project imports:
-import 'sheet/bike_figure.dart';
 import 'look/rider_look.dart';
 import 'rider_pose.dart';
 import 'rig/rider_on_foot.dart';
 import 'rig/seated_rider.dart';
+import 'sheet/bike_figure.dart';
 
 /// Paints the fall, roadside run, mount and return as separate objects.
 class RecoveryPainter {

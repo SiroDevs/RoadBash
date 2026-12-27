@@ -6,15 +6,15 @@ import 'dart:ui';
 import 'package:flame/components.dart';
 
 // Project imports:
-import '../hud/dashboard/dashboard_layout.dart';
-import '../road/road_renderer.dart';
-import 'dust_trail.dart';
 import '../../../common/art/look/rider_look.dart';
 import '../../../common/art/recovery_painter.dart';
 import '../../../common/art/rider_frame.dart';
 import '../../../common/art/rider_pose.dart';
-import 'rider_rig.dart';
 import '../../../common/art/rider_sprite.dart';
+import '../hud/dashboard/dashboard_layout.dart';
+import '../road/road_renderer.dart';
+import 'dust_trail.dart';
+import 'rider_rig.dart';
 import 'rig/steer_facing.dart';
 
 /// Flame component that draws the player's bike and rider.

@@ -2,10 +2,10 @@
 import 'dart:ui';
 
 // Project imports:
+import '../look/rider_look.dart';
 import '../sheet/art_ink.dart';
 import '../sheet/part_motion.dart';
 import '../sheet/rider_sheets.dart';
-import '../look/rider_look.dart';
 import 'rider_leg.dart';
 
 /// The rider standing and facing the camera, built from separate parts.

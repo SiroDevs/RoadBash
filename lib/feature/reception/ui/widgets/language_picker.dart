@@ -15,7 +15,14 @@ import '../../../settings/cubit/settings_cubit.dart';
 class LanguagePicker extends StatelessWidget {
   const LanguagePicker({super.key});
 
-  static const _options = {'en': 'English', 'sw': 'Kiswahili'};
+  static const _options = {
+    'en': 'English',
+    'sw': 'Kiswahili',
+    'fr': 'Français',
+    'es': 'Español',
+    'de': 'Deutsch',
+    'pt': 'Português',
+  };
 
   @override
   Widget build(BuildContext context) {

@@ -2,9 +2,9 @@
 import 'dart:ui';
 
 // Project imports:
+import '../../core/game/road/traffic/road_actor.dart';
 import '../art/look/rider_look.dart';
 import '../art/rider_sprite.dart';
-import '../../core/game/road/traffic/road_actor.dart';
 
 /// A bike standing in a scene preview, drawn like a rival.
 class PreviewBike implements RoadActor {

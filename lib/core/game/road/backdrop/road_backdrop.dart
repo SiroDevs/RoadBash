@@ -8,9 +8,9 @@ import 'package:flame/components.dart';
 import '../../../../common/objects/building/skyline/skyline.dart';
 import '../../../../common/objects/mountain/hills.dart';
 import '../../utils/paint_utils.dart';
-import 'backdrop_clouds.dart';
 import '../config/road_config.dart';
 import '../scene_theme.dart';
+import 'backdrop_clouds.dart';
 
 /// Sky, hills, clouds and skyline behind the road.
 class RoadBackdrop {

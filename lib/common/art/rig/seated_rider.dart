@@ -2,11 +2,11 @@
 import 'dart:ui';
 
 // Project imports:
+import '../look/rider_look.dart';
+import '../rider_pose.dart';
 import '../sheet/art_ink.dart';
 import '../sheet/part_motion.dart';
 import '../sheet/rider_sheets.dart';
-import '../look/rider_look.dart';
-import '../rider_pose.dart';
 import 'seated_legs.dart';
 import 'seated_upper.dart';
 

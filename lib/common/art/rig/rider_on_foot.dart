@@ -3,8 +3,8 @@ import 'dart:math' as math;
 import 'dart:ui';
 
 // Project imports:
-import '../sheet/part_motion.dart';
 import '../look/rider_look.dart';
+import '../sheet/part_motion.dart';
 import 'runner_figure.dart';
 import 'runner_pose.dart';
 

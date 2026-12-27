@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 // Package imports:
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:styled_widget/styled_widget.dart';
 
 // Project imports:
 import '../../../../common/layout/retro_sizes.dart';
@@ -94,18 +95,17 @@ class SceneInfo extends StatelessWidget {
               },
             ),
           ],
-          if (id != null && canStartRide) ...[
-            SizedBox(height: sizes.gap),
-            SizedBox(
-              width: double.infinity,
-              child: RetroButton(l10n.menuStartRide, onTap: onStartRide),
+          SizedBox(height: sizes.gap),
+          [
+            if (id != null && canStartRide) ...[
+              RetroButton(l10n.menuStartRide, onTap: onStartRide),
+            ],
+            SizedBox(width: sizes.gapSmall),
+            RetroLinkButton(
+              l10n.menuHowToPlay,
+              onTap: () => _showControls(context),
             ),
-          ],
-          SizedBox(height: sizes.gapSmall),
-          RetroLinkButton(
-            l10n.menuHowToPlay,
-            onTap: () => _showControls(context),
-          ),
+          ].toRow(),
         ],
       ),
     );

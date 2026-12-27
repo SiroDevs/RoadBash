@@ -9,15 +9,15 @@ import 'package:flame/components.dart' show Vector2;
 // Project imports:
 import '../../core/game/hud/dashboard/dashboard_layout.dart';
 import '../../core/game/rider/dust_trail.dart';
-import '../art/look/rider_look.dart';
-import '../art/look/rider_looks.dart';
 import '../../core/game/rider/rider_rig.dart';
-import '../art/rider_sprite.dart';
 import '../../core/game/road/config/vehicle_config.dart';
 import '../../core/game/road/road_renderer.dart';
 import '../../core/game/road/scene_theme.dart';
 import '../../core/game/road/traffic/road_traffic.dart';
 import '../../domain/models/scene_id.dart';
+import '../art/look/rider_look.dart';
+import '../art/look/rider_looks.dart';
+import '../art/rider_sprite.dart';
 import 'preview_bike.dart';
 
 /// Stills of each scene, drawn by the game's own road code with the main rider
